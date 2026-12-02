@@ -67,7 +67,7 @@ I'm Hoang Vu Le, an Artificial Intelligence Student🚀 at Ho Chi Minh City Univ
 
 > 📦 3.1 MB Used in GitHub's Storage 
  > 
-> 🏆 892 Contributions in the Year 2026
+> 🏆 886 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -78,20 +78,20 @@ I'm Hoang Vu Le, an Artificial Intelligence Student🚀 at Ho Chi Minh City Univ
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                938 commits         ███████░░░░░░░░░░░░░░░░░░   26.12 % 
+🌞 Morning                938 commits         ███████░░░░░░░░░░░░░░░░░░   26.11 % 
 🌆 Daytime                653 commits         █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
-🌃 Evening                958 commits         ███████░░░░░░░░░░░░░░░░░░   26.68 % 
-🌙 Night                  1042 commits        ███████░░░░░░░░░░░░░░░░░░   29.02 % 
+🌃 Evening                959 commits         ███████░░░░░░░░░░░░░░░░░░   26.70 % 
+🌙 Night                  1042 commits        ███████░░░░░░░░░░░░░░░░░░   29.01 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
 Monday                   525 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
-Tuesday                  391 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.89 % 
+Tuesday                  392 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
 Wednesday                422 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
-Thursday                 583 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
+Thursday                 583 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
 Friday                   537 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.95 % 
-Saturday                 517 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
+Saturday                 517 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
 Sunday                   616 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
 ```
 
@@ -123,11 +123,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   24 repos            █████████░░░░░░░░░░░░░░░░   37.50 % 
-Jupyter Notebook         19 repos            ███████░░░░░░░░░░░░░░░░░░   29.69 % 
-TeX                      9 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.06 % 
-TypeScript               5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
-HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+Python                   23 repos            █████████░░░░░░░░░░░░░░░░   36.51 % 
+Jupyter Notebook         19 repos            ████████░░░░░░░░░░░░░░░░░   30.16 % 
+TeX                      9 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+TypeScript               5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
+HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
 ```
 
 
@@ -137,7 +137,7 @@ HTML                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/PrORain-HCMUS/PrORain-HCMUS/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 12:34:52 UTC
+ Last Updated on 02/12/2026 18:47:42 UTC
 <!--END_SECTION:waka-->
 
 
