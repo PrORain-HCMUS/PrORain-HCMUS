@@ -61,13 +61,13 @@ I'm Hoang Vu Le, an Artificial Intelligence Student🚀 at Ho Chi Minh City Univ
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-28%20hrs%201%20min-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-39.23%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-39.88%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 3.1 MB Used in GitHub's Storage 
  > 
-> 🏆 977 Contributions in the Year 2026
+> 🏆 1,077 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -78,21 +78,21 @@ I'm Hoang Vu Le, an Artificial Intelligence Student🚀 at Ho Chi Minh City Univ
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1049 commits        ██████░░░░░░░░░░░░░░░░░░░   25.04 % 
-🌆 Daytime                716 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.09 % 
-🌃 Evening                1209 commits        ███████░░░░░░░░░░░░░░░░░░   28.86 % 
-🌙 Night                  1215 commits        ███████░░░░░░░░░░░░░░░░░░   29.00 % 
+🌞 Morning                988 commits         ██████░░░░░░░░░░░░░░░░░░░   22.71 % 
+🌆 Daytime                730 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
+🌃 Evening                1408 commits        ████████░░░░░░░░░░░░░░░░░   32.37 % 
+🌙 Night                  1224 commits        ███████░░░░░░░░░░░░░░░░░░   28.14 % 
 ```
-📅 **I'm Most Productive on Thursday** 
+📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   526 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
-Tuesday                  540 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
-Wednesday                511 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-Thursday                 710 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.95 % 
-Friday                   683 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
-Saturday                 518 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
-Sunday                   701 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.73 % 
+Monday                   526 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+Tuesday                  563 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
+Wednesday                773 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.77 % 
+Thursday                 680 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
+Friday                   589 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
+Saturday                 518 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
+Sunday                   701 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.11 % 
 ```
 
 
@@ -137,7 +137,7 @@ HTML                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/PrORain-HCMUS/PrORain-HCMUS/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 08:11:33 UTC
+ Last Updated on 10/12/2026 11:46:11 UTC
 <!--END_SECTION:waka-->
 
 
