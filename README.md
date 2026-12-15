@@ -1,60 +1,65 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Hoang+Vu+Le!" alt="Typing SVG" />
-</div>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Line map of my path: competitions, research and engineering lines meet at AI software engineer; track under construction leads to owning systems end to end by 2028.">
+</picture>
 
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-222222?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/hoàng-vũ-lê-66572630b/)](https://linkedin.com/in/hoàng-vũ-lê-66572630b/)
-[![Kaggle](https://img.shields.io/badge/-Kaggle-222222?style=flat-square&logo=kaggle&logoColor=white&link=https://kaggle.com/hoangvu128)](https://kaggle.com/hoangvu128)
-[![Facebook](https://img.shields.io/badge/-Facebook-222222?style=flat-square&logo=facebook&logoColor=white&link=https://facebook.com/profile.php?id=100011115345788)](https://facebook.com/profile.php?id=100011115345788)
-[![Instagram](https://img.shields.io/badge/-Instagram-222222?style=flat-square&logo=instagram&logoColor=white&link=https://instagram.com/qinalem_128)](https://instagram.com/qinalem_128)
-[![Gmail](https://img.shields.io/badge/-Gmail-222222?style=flat-square&logo=gmail&logoColor=white&link=mailto:llehoangvum10@gmail.com)](mailto:llehoangvum10@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=prorain-hcmus&label=PROFILE+VIEWS&color=blueviolet&style=flat-square)
+<p align="center">
+  <a href="https://prorain-hcmus.github.io"><img src="assets/link-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://prorain-hcmus.github.io/#writing"><img src="assets/link-blog.svg" height="38" alt="AI/ML blog"></a>
+  <a href="https://learn-swe-1fd.pages.dev"><img src="assets/link-learn.svg" height="38" alt="SWE learning blog"></a>
+  <a href="https://www.linkedin.com/in/ho%C3%A0ng-v%C5%A9-l%C3%AA-66572630b/"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/hoangvu128/code"><img src="assets/link-kaggle.svg" height="38" alt="Kaggle"></a>
+  <a href="mailto:llehoangvum10@gmail.com"><img src="assets/link-email.svg" height="38" alt="Email"></a>
+</p>
 
-</div>
+I design and ship production GenAI systems end to end: from retrieval and agent workflows to the services, data stores and reliability engineering around them.
 
-I'm Hoang Vu Le, an Artificial Intelligence Student🚀 at Ho Chi Minh City University of Science (**HCMUS**). I specialize in **Natural Language Processing (NLP)** and **Large Language Models (LLM)**. My passion lies in exploring and applying Deep Learning, Generative AI, and cutting-edge AI technologies. I'm always open to collaborations and eager to leverage these technologies to create impactful solutions. I believe in continuous learning and staying updated with the latest AI trends to ensure my work aligns with industry standards. 😊
+- **Now:** AI Engineer at **Bosch Global Software Technologies Vietnam**, where I shipped an enterprise GenAI assistant that is live across multiple plants.
+- **Also:** final-year Artificial Intelligence student at **HCMUS** (University of Science, Ho Chi Minh City).
+- **Next two years:** grow into a solid engineer who owns systems from design through delivery and operation.
 
+## Selected work
 
+<p align="center">
+  <a href="https://prorain-hcmus.github.io/conga-page/"><img src="assets/card-conga.svg" width="270" alt="CONGA: remembers long histories. ACM RecSys 2026 oral."></a>
+  <img src="assets/card-vuda.svg" width="270" alt="VuDA-o4: answers that cite the source; 28 of 28 crash recoveries in staging">
+  <a href="https://github.com/PrORain-HCMUS/ClaUSurf-COLIEE"><img src="assets/card-clausurf.svg" width="270" alt="ClaUSurf: reasons over legal cases, COLIEE 2026"></a>
+</p>
 
-<img align="right" alt="gif" width="300px" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+## Publications
 
-🏆 **Languages and Tools:**  
+| Paper | Venue |
+|---|---|
+| **CONGA:** Continual Neural Gated Architecture for Long-History Sequential Recommendation ([paper](https://doi.org/10.1145/3773078.3831761), [project page](https://prorain-hcmus.github.io/conga-page/)) | ACM RecSys 2026, main track, oral. First and corresponding author |
+| **ClaUSurf@COLIEE 2026 Task 2:** A Two-Stage Retrieve-then-Reason Approach for Legal Case Entailment | COLIEE 2026. Co-first and corresponding author |
+| **Not All Residuals Are Equal:** Doubly-Stochastic Mixing Guarantees Balanced Gradient Flow in Multi-Stream Transformers | RET 2026. First and corresponding author |
 
-![Python](https://img.shields.io/badge/Python-3776AB.svg?&style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C.svg?&style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00.svg?&style=flat&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?&style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?&style=flat&logo=javascript&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C.svg?&style=flat&logo=chainlink&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-FF4785.svg?&style=flat&logo=graph&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED.svg?&style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032.svg?&style=flat&logo=git&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4.svg?&style=flat&logo=googlecloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4.svg?&style=flat&logo=microsoftazure&logoColor=white)
-![Weaviate](https://img.shields.io/badge/Weaviate-00C7B7.svg?&style=flat&logo=weaviate&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248.svg?&style=flat&logo=mongodb&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080.svg?&style=flat&logo=latex&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B.svg?&style=flat&logo=streamlit&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-FF7C00.svg?&style=flat&logo=gradio&logoColor=white)
+## Stack
 
+| Area | Tools |
+|---|---|
+| **LLM and agents** | RAG, hybrid retrieval, LangGraph, LangChain, Azure AI services, speech-to-text |
+| **ML and deep learning** | PyTorch, TensorFlow, CUDA, knowledge distillation, fine-tuning, reinforcement learning, computer vision |
+| **Distributed systems** | Kafka, Azure Service Bus, ZooKeeper, CDC, SSE and WebSockets, rate limiting, caching |
+| **Cloud** | Docker, Kubernetes, AKS, Azure Container Apps, Azure App Service, GitHub Actions, observability |
+| **Backend and data** | FastAPI, REST, PostgreSQL, Redis, Cassandra, MongoDB, Azure Cosmos DB, Qdrant, Weaviate |
+| **Languages** | Python, TypeScript, C++, Java |
 
+## GitHub activity
 
-**🏵️ What I'm working on** ...
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=PrORain-HCMUS&border_radius=14&ring=1557d6&fire=d9324a&currStreakLabel=15171c" width="414" alt="GitHub contribution streak">
+  <img src="https://github-readme-stats.vercel.app/api?username=PrORain-HCMUS&show_icons=true&hide_border=false&border_radius=14&title_color=1557d6&icon_color=d9324a&text_color=15171c&bg_color=ffffff" width="414" alt="GitHub statistics">
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrORain-HCMUS&layout=compact&langs_count=8&hide_border=false&border_radius=14&title_color=1557d6&icon_color=d9324a&text_color=15171c&bg_color=ffffff" width="414" alt="Most used languages">
+</p>
 
+Also: national semifinalist, Euréka Student Scientific Research Award (2026); IELTS 7.5.
 
-- 🏢 Working at **Bosch Global Software Technologies Vietnam (BGSW Vietnam)**
-- 🎓 Currently in my **final year**, working on my **graduation thesis** to prepare for graduation
-- 📄 Aiming to conduct research and **publish a paper** within the next 1-2 years
-
-
-
-🔥 **GitHub Streak:**
-
-[![GitHub Streak](https://github-readme-streak-stats-vijaypur.vercel.app?user=PrORain-HCMUS&theme=dark)](https://git.io/streak-stats)
-
-
-📊 **This Week I Spent My Time On:**
+<details>
+<summary><b>Coding activity</b> (updated daily by WakaTime)</summary>
+<br>
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-349%20hrs%2040%20mins-blue?style=flat)
@@ -140,61 +145,15 @@ HTML                     3 repos             █░░░░░░░░░░�
  Last Updated on 15/12/2026 17:16:49 UTC
 <!--END_SECTION:waka-->
 
-
-💬 **Quote:**
-
-<p align="center">
-  <i>"A man is like a fraction whose numerator is what he is and whose denominator is what he thinks of himself. The larger the denominator, the smaller the fraction."</i>
-</p>
-
-<details>
-
-<summary>
-  Summarization
-</summary>
-
-```python
-class HoangVuLe:
-    def __init__(self):
-        self.education = "HCMUS - Artificial Intelligence"
-        self.code = ["Python", "C++", "Java", "TypeScript", "JavaScript"]
-        self.focus = {
-            "main": [
-                "Natural Language Processing (NLP)",
-                "Large Language Models (LLM)"
-            ],
-            "learning": [
-                "Generative AI",
-                "Deep Learning Architectures",
-                "AI Agents & Multi-Agent Systems"
-            ]
-        }
-        self.tools = {
-            "ai_frameworks": ["PyTorch", "TensorFlow", "HuggingFace"],
-            "llm_tools": ["LangChain", "LangGraph"],
-            "databases": ["MongoDB", "Weaviate", "ChromaDB"],
-            "devops": ["Docker", "Git", "Linux"],
-            "cloud": ["Google Cloud Platform", "Azure", "AWS"]
-        }
-        self.interests = [
-            "Building AI-powered applications",
-            "Exploring cutting-edge AI research",
-            "Open source contributions"
-        ]
-    
-    def current_status(self):
-        return "🚀 Always learning and building with AI!"
-    
-    def contact(self):
-        return {
-            "email": "llehoangvum10@gmail.com",
-            "linkedin": "linkedin.com/in/hoàng-vũ-lê-66572630b/",
-            "github": "github.com/PrORain-HCMUS"
-        }
-
-me = HoangVuLe()
-print("Let's build something intelligent together! 🤖")
-```
-
 </details>
 
+---
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/quote-mobile.svg">
+  <img src="assets/quote.svg" width="100%" alt="A man lies on the grass under a tree, eyes closed, hands behind his head, thinking: A man is like a fraction whose numerator is what he is and whose denominator is what he thinks of himself. The larger the denominator, the smaller the fraction. Leo Tolstoy.">
+</picture>
+
+<p align="center">
+  <a href="https://facebook.com/profile.php?id=100011115345788">Facebook</a> · <a href="https://instagram.com/qinalem_128">Instagram</a>
+</p>
