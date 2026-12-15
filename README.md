@@ -47,18 +47,15 @@ I design and ship production GenAI systems end to end: from retrieval and agent 
 
 ## GitHub activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=PrORain-HCMUS&border_radius=14&ring=1557d6&fire=d9324a&currStreakLabel=15171c" width="414" alt="GitHub contribution streak">
-  <img src="https://github-readme-stats.vercel.app/api?username=PrORain-HCMUS&show_icons=true&hide_border=false&border_radius=14&title_color=1557d6&icon_color=d9324a&text_color=15171c&bg_color=ffffff" width="414" alt="GitHub statistics">
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrORain-HCMUS&layout=compact&langs_count=8&hide_border=false&border_radius=14&title_color=1557d6&icon_color=d9324a&text_color=15171c&bg_color=ffffff" width="414" alt="Most used languages">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
+  <img src="assets/activity.svg" width="100%" alt="Activity board: contribution streak and totals, stars, coding time, main languages and when I commit.">
+</picture>
 
 Also: national semifinalist, Euréka Student Scientific Research Award (2026); IELTS 7.5.
 
 <details>
-<summary><b>Coding activity</b> (updated daily by WakaTime)</summary>
+<summary>All WakaTime numbers as text (updated daily)</summary>
 <br>
 
 <!--START_SECTION:waka-->
