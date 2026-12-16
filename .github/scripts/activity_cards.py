@@ -2,6 +2,8 @@
 
 Usage: python3 .github/scripts/activity_cards.py [repo root]
 Numbers come from the GitHub API (public repositories) and from the WakaTime block in README.md.
+The WakaTime action writes that block as plain text, so once the cards are drawn the block is emptied
+and the numbers are kept in assets/waka.json.
 Uses GH_TOKEN when set (as in the workflow), otherwise the GitHub CLI.
 """
 import datetime as dt
@@ -79,10 +81,10 @@ def github_numbers():
     return {"total": total, "since": years[0], "current": current, "longest": longest, "stars": stars, "languages": languages}
 
 
-def waka_numbers():
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    block = readme[readme.index("<!--START_SECTION:waka-->"):readme.index("<!--END_SECTION:waka-->")]
+START, END = "<!--START_SECTION:waka-->", "<!--END_SECTION:waka-->"
 
+
+def parse_waka(block):
     def hours(label):
         found = re.search(rf"/badge/{label}-([\d%2C]+?)%20hrs", block)
         return found.group(1).replace("%2C", ",") if found else None
@@ -93,9 +95,29 @@ def waka_numbers():
             raise SystemExit("The WakaTime block has no commit breakdown; keeping the old cards.")
         return [int(found[n].group(1)) for n in names]
 
-    return {"hours": hours("Code%20Time"), "ai_hours": hours("AI%20Code%20Time"),
+    lines = re.search(r"Written-([\d.]+)%20million", block)
+    return {"lines": lines.group(1) if lines else None, "hours": hours("Code%20Time"), "ai_hours": hours("AI%20Code%20Time"),
             "daytime": commits(["Morning", "Daytime", "Evening", "Night"]),
             "weekday": commits(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"])}
+
+
+def waka_numbers():
+    """From the block the action just wrote, or from the last saved copy if it is already empty."""
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    block = readme[readme.index(START) + len(START):readme.index(END)]
+    saved = ROOT / "assets" / "waka.json"
+    if not block.strip():
+        return json.loads(saved.read_text(encoding="utf-8"))
+    numbers = parse_waka(block)
+    saved.write_text(json.dumps(numbers) + "\n", encoding="utf-8")
+    return numbers
+
+
+def clear_waka_block():
+    path = ROOT / "README.md"
+    readme = path.read_text(encoding="utf-8")
+    # The action's pattern needs at least one character between the two markers.
+    path.write_text(readme[:readme.index(START) + len(START)] + "\n" + readme[readme.index(END):], encoding="utf-8")
 
 
 def T(x, y, s, size=20, fill=SIGN, weight=400, anchor="start"):
@@ -186,6 +208,8 @@ def draw(gh, waka):
     if waka["hours"]:
         tiles.append((f"{waka['hours']} h", "Coding time",
                       f"AI coding: {waka['ai_hours']} h" if waka["ai_hours"] else "tracked by WakaTime", SIGN))
+    if waka.get("lines"):
+        tiles.append((f"{float(waka['lines']):.0f} M", "Lines written", "all my code, by WakaTime", BLUE))
     label = ("Activity. " + " ".join(f"{name}: {value}, {note}." for value, name, note, _ in tiles)
              + " Main languages of public repositories: " + ", ".join(f"{k} {v}" for k, v in gh["languages"].most_common(5)) + "."
              + f" Busiest time to commit: {DAYTIMES[waka['daytime'].index(max(waka['daytime']))]};"
@@ -201,17 +225,21 @@ def draw(gh, waka):
     write("activity", 1200, 656, body, label)
 
     # phone
+    rows = (len(tiles) + 1) // 2
+    top = 134 + rows * 156 - 12
     body = header(600, 112, date, True)
-    body += "".join(tile(20 + (i % 2) * 288, 134 + (i // 2) * 156, 272, *t) for i, t in enumerate(tiles))
-    body += language_panel(20, 450, 560, 360, gh["languages"])
-    body += panel(20, 826, 560, 520, "When I commit", "share of commits, by time of day and weekday", YELLOW)
-    body += columns(100, 946, DAYTIMES, waka["daytime"], 100, 140) + columns(52, 1150, WEEKDAYS, waka["weekday"], 71, 140)
-    write("activity-mobile", 600, 1366, body, label)
+    body += "".join(tile(20 + (i % 2) * 288 if not (i == len(tiles) - 1 and len(tiles) % 2) else 20, 134 + (i // 2) * 156,
+                         272 if not (i == len(tiles) - 1 and len(tiles) % 2) else 560, *t) for i, t in enumerate(tiles))
+    body += language_panel(20, top, 560, 360, gh["languages"])
+    body += panel(20, top + 376, 560, 520, "When I commit", "share of commits, by time of day and weekday", YELLOW)
+    body += columns(100, top + 496, DAYTIMES, waka["daytime"], 100, 140) + columns(52, top + 700, WEEKDAYS, waka["weekday"], 71, 140)
+    write("activity-mobile", 600, top + 916, body, label)
 
 
 if __name__ == "__main__":
     waka = waka_numbers()
     gh = github_numbers()
     draw(gh, waka)
+    clear_waka_block()
     print(f"streak {gh['current']} (longest {gh['longest']}), contributions {gh['total']}, stars {gh['stars']}, "
           f"languages {dict(gh['languages'].most_common(5))}, hours {waka['hours']}")
