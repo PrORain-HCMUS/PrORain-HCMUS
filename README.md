@@ -55,6 +55,87 @@ I design and ship production GenAI systems end to end: from retrieval and agent 
 Also: national semifinalist, Euréka Student Scientific Research Award (2026); IELTS 7.5.
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-349%20hrs%2040%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-28%20hrs%201%20min-blue?style=flat)
+
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-45.76%20million%20lines%20of%20code-blue?style=flat)
+
+**🐱 My GitHub Data** 
+
+> 📦 3.2 MB Used in GitHub's Storage 
+ > 
+> 🏆 4,805 Contributions in the Year 2026
+ > 
+> 🚫 Not Opted to Hire
+ > 
+> 📜 32 Public Repositories 
+ > 
+> 🔑 31 Private Repositories 
+ > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                1776 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
+🌆 Daytime                1932 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.14 % 
+🌃 Evening                5626 commits        ███████████░░░░░░░░░░░░░░   44.08 % 
+🌙 Night                  3429 commits        ███████░░░░░░░░░░░░░░░░░░   26.87 % 
+```
+📅 **I'm Most Productive on Wednesday** 
+
+```text
+Monday                   973 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
+Tuesday                  1995 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
+Wednesday                2427 commits        █████░░░░░░░░░░░░░░░░░░░░   19.02 % 
+Thursday                 2156 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
+Friday                   1506 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
+Saturday                 1553 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
+Sunday                   2153 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Ho_Chi_Minh
+
+💬 Programming Languages: 
+No Activity Tracked This Week
+
+🔥 Editors: 
+No Activity Tracked This Week
+
+🐱‍💻 Projects: 
+No Activity Tracked This Week
+
+💻 Operating System: 
+No Activity Tracked This Week
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
+**I Mostly Code in Python** 
+
+```text
+Python                   23 repos            █████████░░░░░░░░░░░░░░░░   34.85 % 
+Jupyter Notebook         19 repos            ███████░░░░░░░░░░░░░░░░░░   28.79 % 
+TeX                      10 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
+HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
+JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+```
+
+
+
+**Timeline**
+
+![Lines of Code chart](https://raw.githubusercontent.com/PrORain-HCMUS/PrORain-HCMUS/main/assets/bar_graph.png)
+
+
+ Last Updated on 24/12/2026 03:55:44 UTC
 <!--END_SECTION:waka-->
 
 ---
